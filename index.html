@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Soma Wellness Studio — Sanctuary for Touch, Tea & Earth</title>
+  <meta name="description" content="Soma Wellness Studio: a sanctuary to slow down. Signature rituals of touch, breath, sound, tea and ecological reverence." />
+  <link rel="canonical" href="/" />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="logo">☉</span>
+        <span>Soma Wellness Studio</span>
+      </a>
+      <nav class="menu">
+        <a href="index.html#story">Story</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="https://wa.me/977XXXXXXXXXX" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp</a>
+        <a href="contact.html" class="btn btn-primary">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container fade-in">
+      <h1>Return to the body, remember the Earth.</h1>
+      <p class="lead">Ancient Himalayan wisdom woven with modern care: massage, sound healing, pregnancy support, and tea rituals in a quiet, sacred space.</p>
+      <div class="cta-row">
+        <a href="services.html" class="btn btn-primary">Explore Rituals</a>
+        <a href="about.html" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Highlights (Holistic Healing, Sacred Space, Expert Care) -->
+  <section id="features">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Holistic Wisdom, Sacred Space, Compassionate Care</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card fade-in">
+          <h3>Holistic Healing</h3>
+          <p>In a world filled with constant noise and endless distractions, finding moments of peace can feel elusive. At Soma, we invite you to experience the profound healing that arises from embracing stillness and reconnecting with your inner wisdom.</p>
+        </div>
+        <div class="card fade-in">
+          <h3>Sacred Space</h3>
+          <p>Our studio is designed as a sanctuary—a place where your nervous system can exhale. With Himalayan textures, warm light and whispering plants, you’re invited to soften and simply be.</p>
+        </div>
+        <div class="card fade-in">
+          <h3>Expert Care</h3>
+          <p>Woman‑centered and trauma‑informed, our practitioners honour the whole you. Whether you are pregnant, postpartum or simply needing to be held, we tailor every ritual to your body’s needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Your Soma Journey (Filter Buttons) -->
+  <section id="journey">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Your Soma Journey</h2>
+        <p>What does your body need today? Choose a path below and we’ll guide you towards the rituals that resonate.</p>
+      </div>
+      <div class="cta-row" style="justify-content:center;flex-wrap:wrap;gap:0.8rem">
+        <button class="btn btn-outline" data-filter="all">All</button>
+        <button class="btn btn-outline" data-filter="relax">Relax</button>
+        <button class="btn btn-outline" data-filter="nourish">Nourish</button>
+        <button class="btn btn-outline" data-filter="heal">Heal</button>
+        <button class="btn btn-outline" data-filter="awaken">Awaken</button>
+      </div>
+      <div class="grid grid-4" id="journey-grid" style="margin-top:2rem">
+        <!-- Example cards mapped to categories; additional items can be added dynamically -->
+        <div class="card fade-in" data-category="relax heal">
+          <img src="assets/massage.jpg" alt="Massage Therapies">
+          <h3>Massage Therapies</h3>
+          <p>Relaxation, Soma Signature, therapeutic focus for back/neck/hips.</p>
+          <a href="services/massage.html" class="btn btn-outline" style="margin-top:1rem">Learn More</a>
+        </div>
+        <div class="card fade-in" data-category="awaken heal">
+          <img src="assets/holistic.jpg" alt="Holistic Healing">
+          <h3>Holistic Healing</h3>
+          <p>Reiki‑inspired touch, somatic grounding and gentle integration.</p>
+          <a href="services/holistic.html" class="btn btn-outline" style="margin-top:1rem">Learn More</a>
+        </div>
+        <div class="card fade-in" data-category="nourish relax">
+          <img src="assets/yoga.jpg" alt="Yoga & Meditation">
+          <h3>Yoga & Meditation</h3>
+          <p>Mindful movement, breathwork and sound baths to attune your body and spirit.</p>
+          <a href="services/yoga.html" class="btn btn-outline" style="margin-top:1rem">Learn More</a>
+        </div>
+        <div class="card fade-in" data-category="nourish heal">
+          <img src="assets/pregnancy.jpg" alt="Pregnancy Care">
+          <h3>Pregnancy & Postpartum</h3>
+          <p>Safe positioning, soothing touch and emotional support for new & expecting mothers.</p>
+          <a href="services/pregnancy.html" class="btn btn-outline" style="margin-top:1rem">Learn More</a>
+        </div>
+        <div class="card fade-in" data-category="nourish relax">
+          <img src="assets/tea.jpg" alt="Tea & Tisanes">
+          <h3>Tea & Tisanes</h3>
+          <p>Himalayan teas & rituals—presence, warmth and mindful ceremony.</p>
+          <a href="services/tea.html" class="btn btn-outline" style="margin-top:1rem">Learn More</a>
+        </div>
+        <div class="card fade-in" data-category="awaken heal">
+          <img src="assets/art.jpg" alt="Art & Creativity">
+          <h3>Art & Creativity</h3>
+          <p>Art‑as‑prayer circles, creative ritual ateliers and story gatherings.</p>
+          <a href="services/art.html" class="btn btn-outline" style="margin-top:1rem">Learn More</a>
+        </div>
+        <div class="card fade-in" data-category="nourish heal">
+          <img src="assets/beauty.jpg" alt="Natural Beauty">
+          <h3>Natural Beauty</h3>
+          <p>Lavanya facials, body scrubs and botanical skincare.</p>
+          <a href="services/beauty.html" class="btn btn-outline" style="margin-top:1rem">Learn More</a>
+        </div>
+        <div class="card fade-in" data-category="nourish relax heal">
+          <img src="assets/products.jpg" alt="Wellness Products">
+          <h3>Nepali Products</h3>
+          <p>Handmade oils, teas and small‑batch wellness goods.</p>
+          <a href="services/products.html" class="btn btn-outline" style="margin-top:1rem">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action (Follow, Book, Membership) -->
+  <section id="cta" style="background:var(--ivory)">
+    <div class="container fade-in" style="text-align:center">
+      <h2>Come Home to Yourself</h2>
+      <p>Whether you’re seeking rest, renewal or a return to your own wise heart, Soma is here to welcome you.</p>
+      <div class="cta-row" style="justify-content:center">
+        <a href="https://www.instagram.com/yourhandle" target="_blank" rel="noopener" class="btn btn-outline">Follow on Instagram</a>
+        <a href="contact.html" class="btn btn-primary">Book Your Ritual</a>
+        <a href="shop.html" class="btn btn-outline">Explore Our Shop</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story & Philosophy -->
+  <section id="story">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Our Story</h2>
+      </div>
+      <div class="grid grid-2">
+        <div class="fade-in">
+          <p>Soma was born from a longing for softness—a response to a world that asks us to be constantly productive and resilient. Founded by Prakriti & Aadi, it began as a sacred tea ceremony in their Pepsicola home. Over the years, Soma grew into a sanctuary for touch, sound and earth‑based ritual. Today, our community gathers to remember what it feels like to breathe, to be held and to heal together.</p>
+          <p>Our name comes from the Sanskrit word for the nectar of the Moon. It reminds us that healing is a return to the feminine, to the rhythm of cycles and to the pleasure of simply being. Soma invites you into a space where your body is listened to and honoured, where each cup of tea is a prayer and each touch is a blessing.</p>
+        </div>
+        <div class="fade-in">
+          <img src="assets/hero.jpg" alt="Soma tea ritual">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="values">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Our Philosophy</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card fade-in">
+          <h3>Holistic Care</h3>
+          <p>We tend to your mind, body and spirit as inseparable parts of a whole. Every ritual is rooted in both ancient wisdom and modern science.</p>
+        </div>
+        <div class="card fade-in">
+          <h3>Authenticity</h3>
+          <p>Our practices are drawn from living traditions and offered with respect. We honour each ritual’s lineage and adapt it gently for our context.</p>
+        </div>
+        <div class="card fade-in">
+          <h3>Compassion</h3>
+          <p>We hold space for your emotions, stories and needs with tenderness. Healing happens in relationships—in the way we listen and the way we care.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ecology / Earth Care -->
+  <section id="ecology" style="background:var(--ivory)">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Ecological Wellness & Climate Action</h2>
+        <p>Because healing ourselves and healing the Earth are one and the same.</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="fade-in">
+          <p>Soma is committed to reducing our carbon footprint, sourcing materials sustainably and offering rituals that connect you with the living Earth. We partner with local farmers, reuse and recycle our packaging and measure our impact annually. We also host regular tea ceremonies, climate grief circles and community clean‑ups.</p>
+          <p>Prefer your own photos? Replace any of the image URLs in this site with your Google Drive links (set to anyone‑with‑link view). We encourage personalising your Soma journey with images that resonate with you.</p>
+          <a href="https://maps.google.com?q=Soma+Wellness+Studio" target="_blank" rel="noopener" class="btn btn-outline" style="margin-top:1rem">Find us on Google Maps</a>
+        </div>
+        <div class="fade-in">
+          <!-- Use decorative photo strip from our images -->
+          <div class="grid grid-3" style="gap:0.5rem">
+            <img src="assets/tea.jpg" alt="Tea Ceremony">
+            <img src="assets/yoga.jpg" alt="Meditation">
+            <img src="assets/products.jpg" alt="Herbal Products">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reflections / Testimonials -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Reflections from our Community</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card fade-in">
+          <p>“I remembered my breath again. In the quiet hands of Soma, I felt time dissolve.”</p>
+        </div>
+        <div class="card fade-in">
+          <p>“It was like someone was holding the part of me that never speaks. I left feeling seen.”</p>
+        </div>
+        <div class="card fade-in">
+          <p>“My nervous system exhaled. I cried, laughed and poured tea into the Earth. Thank you for this sacred work.”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Connect -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Connect With Us</h2>
+      </div>
+      <div class="grid grid-2">
+        <div class="fade-in">
+          <p><strong>Address:</strong> Pepsicola, New Townplanning, Kathmandu, Nepal</p>
+          <p><strong>Hours:</strong> 11:00 – 18:00 (Mon–Sun)</p>
+          <p><strong>Phone:</strong> +977‑XXXXXXXXXX</p>
+          <p><strong>Email:</strong> hello@soma.com</p>
+          <p class="small-text">For quick replies, DM us on Instagram or message on WhatsApp.</p>
+          <div class="cta-row">
+            <a href="https://www.instagram.com/yourhandle" target="_blank" rel="noopener" class="btn btn-outline">Instagram</a>
+            <a href="https://wa.me/977XXXXXXXXXX" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp Us</a>
+          </div>
+        </div>
+        <div class="fade-in">
+          <form action="#" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="subject" placeholder="Subject" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand"><span class="logo">☉</span><strong>Soma Wellness Studio</strong></div>
+          <p class="small-text">Holistic wellness in the Himalayan calm. Prenatal & postpartum safe. By appointment.</p>
+        </div>
+        <div>
+          <div class="small-text"><strong>Links</strong></div>
+          <p class="small-text"><a href="#features">Highlights</a> · <a href="#journey">Journey</a> · <a href="#story">Story</a> · <a href="#ecology">Ecology</a> · <a href="contact.html">Contact</a></p>
+        </div>
+        <div>
+          <div class="small-text"><strong>Connect</strong></div>
+          <p class="small-text"><a href="https://wa.me/977XXXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:hello@soma.com">Email</a></p>
+        </div>
+      </div>
+      <p class="small-text" style="margin-top:20px">© <span id="year"></span> Soma Wellness Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- Scripts -->
+  <script>
+    // Fade-in intersection observer
+    document.addEventListener('DOMContentLoaded', function() {
+      const faders = document.querySelectorAll('.fade-in');
+      const appearOnScroll = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('appear');
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+      faders.forEach(fader => {
+        appearOnScroll.observe(fader);
+      });
+
+      // Back to top button
+      const backToTop = document.getElementById('backToTop');
+      window.addEventListener('scroll', () => {
+        backToTop.style.display = window.scrollY > 400 ? 'grid' : 'none';
+      });
+      backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Update year in footer
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Soma Journey filtering
+      const buttons = document.querySelectorAll('[data-filter]');
+      const items = document.querySelectorAll('#journey-grid .card');
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter;
+          buttons.forEach(b => b.classList.remove('btn-primary'));
+          btn.classList.add('btn-primary');
+          items.forEach(item => {
+            const categories = item.dataset.category.split(' ');
+            if (filter === 'all' || categories.includes(filter)) {
+              item.style.display = '';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

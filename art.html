@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Art & Creativity — Soma Wellness Studio</title>
+  <meta name="description" content="Explore art as prayer and creative expression at Soma. Join our mandala painting, story circles, clay sculpting and poetry rituals." />
+  <link rel="stylesheet" href="../style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="../index.html" class="brand"><span class="logo">☉</span><span>Soma Wellness Studio</span></a>
+      <nav class="menu">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../services.html">Services</a>
+        <a href="../gallery.html">Gallery</a>
+        <a href="../shop.html">Shop</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="https://wa.me/977XXXXXXXXXX" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp</a>
+        <a href="../contact.html" class="btn btn-primary">Book Now</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero" style="padding:100px 0 80px">
+    <div class="container fade-in">
+      <h1>Art & Creativity</h1>
+      <p class="lead">Rituals of expression to awaken the artist within.</p>
+    </div>
+  </section>
+  <section id="why">
+    <div class="container">
+      <div class="section-title fade-in"><h2>Why Soma?</h2></div>
+      <div class="grid grid-3">
+        <div class="card fade-in"><h3>Art as Prayer</h3><p>We believe creativity is a sacred act—a way to honour the divine through form, colour and movement.</p></div>
+        <div class="card fade-in"><h3>Creative Expression</h3><p>Our rituals provide gentle guidance while leaving ample space for your authentic voice.</p></div>
+        <div class="card fade-in"><h3>Community</h3><p>Create alongside others, share stories and witness the beauty in each person’s expression.</p></div>
+      </div>
+    </div>
+  </section>
+  <section id="signature" style="background:var(--ivory)">
+    <div class="container">
+      <div class="section-title fade-in"><h2>Signature Rituals</h2></div>
+      <div class="grid grid-3">
+        <div class="card fade-in"><h3>Mandala Painting</h3><p>Paint intricate mandalas with natural pigments while meditating on intention and symmetry.</p><a href="../contact.html" class="btn btn-primary" style="margin-top:1rem">Book Now</a></div>
+        <div class="card fade-in"><h3>Story Circle</h3><p>Gather in a circle to share personal stories, folktales and myths while sipping tea.</p><a href="../contact.html" class="btn btn-primary" style="margin-top:1rem">Book Now</a></div>
+        <div class="card fade-in"><h3>Clay Sculpting</h3><p>Work with clay to form vessels, figures or sacred symbols, letting your hands speak.</p><a href="../contact.html" class="btn btn-primary" style="margin-top:1rem">Book Now</a></div>
+      </div>
+    </div>
+  </section>
+  <section id="more">
+    <div class="container">
+      <div class="section-title fade-in"><h2>More Rituals</h2></div>
+      <div class="grid grid-3">
+        <div class="card fade-in"><h3>Poetry Journal</h3><p>Write free‑form poetry and share in pairs, listening deeply to each other.</p><a href="../contact.html" class="btn btn-outline" style="margin-top:1rem">Learn More</a></div>
+        <div class="card fade-in"><h3>Dance & Breath</h3><p>Combine free movement with breath to explore non‑verbal expression.</p><a href="../contact.html" class="btn btn-outline" style="margin-top:1rem">Learn More</a></div>
+        <div class="card fade-in"><h3>Collaborative Mural</h3><p>Contribute to a communal art piece that evolves over time and tells a collective story.</p><a href="../contact.html" class="btn btn-outline" style="margin-top:1rem">Learn More</a></div>
+      </div>
+    </div>
+  </section>
+  <section id="expect" style="background:var(--ivory)">
+    <div class="container">
+      <div class="section-title fade-in"><h2>What to Expect</h2></div>
+      <p class="fade-in" style="max-width:60ch;margin-bottom:2rem">Art sessions begin with a short grounding meditation. Materials are provided and you are guided through simple prompts. There is no right or wrong way to create. We close by sharing our pieces and reflections.</p>
+      <div class="grid grid-4">
+        <div class="card fade-in"><h3>Grounding</h3><p>Arrive, breathe and connect to your creative centre.</p></div>
+        <div class="card fade-in"><h3>Creation</h3><p>Engage with your chosen medium guided by gentle prompts.</p></div>
+        <div class="card fade-in"><h3>Sharing</h3><p>Witness your own and others’ expressions without judgement.</p></div>
+        <div class="card fade-in"><h3>Closing</h3><p>Offer gratitude to the muse and carry your inspiration home.</p></div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="brand"><span class="logo">☉</span><strong>Soma Wellness Studio</strong></div><p class="small-text">Holistic wellness in the Himalayan calm. Prenatal & postpartum safe. By appointment.</p></div>
+        <div><div class="small-text"><strong>Links</strong></div><p class="small-text"><a href="../index.html">Home</a> · <a href="../services.html">Services</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a></p></div>
+        <div><div class="small-text"><strong>Connect</strong></div><p class="small-text"><a href="https://wa.me/977XXXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:hello@soma.com">Email</a></p></div>
+      </div>
+      <p class="small-text" style="margin-top:20px">© <span id="year"></span> Soma Wellness Studio.</p>
+    </div>
+  </footer>
+  <button id="backToTop" aria-label="Back to top">↑</button>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const faders = document.querySelectorAll('.fade-in');
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('appear');
+          obs.unobserve(entry.target);
+        });
+      }, { threshold:0.1, rootMargin:'0px 0px -50px 0px' });
+      faders.forEach(f => observer.observe(f));
+      const backToTop = document.getElementById('backToTop');
+      window.addEventListener('scroll', () => {
+        backToTop.style.display = window.scrollY > 300 ? 'grid' : 'none';
+      });
+      backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
